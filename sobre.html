@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <title>Sobre nós</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: rgb(237, 237, 238);
+    }
+
+    #barra_navegacao {
+      width: 100%;
+      height: 110px;
+      background-color: #111;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+    }
+
+    #nav_img {
+      align-items: center;
+      justify-content: center;
+      display: flex;
+      width: 10%;
+      height: 100%;
+    }
+
+    #nav_itens a {
+      text-decoration: none;
+      color: white;
+      margin-right: 15px;
+      font-size: 18px;
+      padding: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    #nav_itens a:hover {
+      background-color: #555;
+    }
+
+    #voltar {
+      margin: 40px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #voltar a {
+      padding: 0px;
+      margin: 0px;
+      color: black;
+      border-bottom: solid black 1px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    #voltar a:hover {
+      border-bottom: solid white 1px;
+      background-color: black;
+      color: white;
+    }
+
+    #voltar img {
+      padding-top: 10px;
+    }
+
+    #info {
+      margin-left: 40px;
+      margin-bottom: 40px;
+    }
+
+    #info h1 {
+      margin-bottom: 10px;
+    }
+
+    hr {
+      width: 94%;
+      margin: 20px auto;
+    }
+
+    #feedback {
+      margin-left: 40px;
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+
+    #feedback h2 {
+      margin-bottom: 10px;
+    }
+
+    #feedback button {
+      padding: 7px;
+      margin-right: 11px;
+      border: 1px solid grey;
+    }
+
+    #feedback button:hover {
+      cursor: pointer;
+      background-color: rgb(173, 173, 173);
+    }
+
+    #contato {
+      align-items: center;
+      display: flex;
+      margin: auto 40px;
+      border: 1px solid black;
+      padding: 20px;
+    }
+
+    #atendimento {
+      justify-content: center;
+      align-items: center;
+      display: flex;
+      margin-left: auto;
+      border: solid 1px black;
+      padding: 10px;
+    }
+
+    #atendimento a {
+      margin-right: 10px;
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    #atendimento:hover {
+      background-color: rgb(212, 212, 212);
+    }
+
+    #imagem-seta {
+      margin-top: 5px;
+    }
+
+    #rodape {
+      width: 100%;
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 146.5px;
+    }
+
+    #rodape p {
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      #barra_navegacao {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="barra_navegacao">
+    <div id="nav_img">
+      <img src=./imagens/logo.png alt="Logo Adidas" style="width: 69px; height: 56.5px;">
+    </div>
+    <div id="nav_itens">
+      <a href="./index.html">Início</a>
+      <a href="./produtos.html">Produtos</a>
+      <a href="./contato.html">Contato</a>
+      <a href="./sobre.html">Sobre</a>
+    </div>
+  </div>
+
+  <section>
+    <div id="voltar">
+      <img src=./imagens/setaV.png style="width: 20px; text-align: center;">
+      <a href="#">VOLTAR</a>
+    </div>
+
+    <div id="info">
+      <h1>SOBRE NÓS</h1>
+      <p>adidas do Brasil Ltda.</p>
+      <p>Inscrita no CNPJ/ME sob o nº 42.274.696/0025-61,</p>
+      <p>na Rua Pataxós nº 241, Galpão 1, Bairro Jardim Magali, Município de Embu, Estado</p>
+      <p>de São Paulo - CEP 06833-073.</p>
+    </div>
+
+
+    <hr>
+
+
+
+    <div id="feedback">
+      <h2>VOCÊ ACHOU ESSE ARTIGO ÚTIL?</h2>
+      <div id="escolha">
+        <button onclick="feedback()" id="botaoSim">Sim</button>
+        <button onclick="feedback()" id="botaoNao">Não</button>
+      </div>
+    </div>
+
+    <div id="contato">
+      <div id="ajuda">
+        <h3>VOCÊ TEM ALGUMA DÚVIDA, PRECISA DE AJUDA? ACESSE O NOSSO CONTATO!!!</h5>
+          <br>
+          <p>ATENDIMENTO: Segunda à sexta-feira: 9:00 - 21:00 | sábado: 10:00 - 18:00</p>
+          <p>* Exceto feriados nacionais</p>
+      </div>
+      <div id="atendimento">
+        <a href="./contato.html">ATENDIMENTO AO CLIENTE</a>
+        <div id="imagem-seta">
+          <img style="width: 30px;" height="30px" src=./imagens/right-arrow.png>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="rodape">
+    <p>&copy; 2025 Adidas. Todos os direitos reservados.<br>
+      Feito com ♡ para conectar pessoas e roupas.<br>
+      Siga-nos nas redes sociais (@adidasoficial) e acompanhe as novidades!
+    </p>
+  </div>
+
+  <script>
+    function feedback() {
+      document.getElementById('escolha').innerHTML = "Obrigado pelo seu feedback."
+      document.getElementById('escolha').innerHTML = "Obrigado pelo seu feedback."
+    }
+  </script>
+</body>
+
+</html>

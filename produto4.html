@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produto | Adidas Oficial</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: rgb(237, 237, 238);
+    }
+
+    #barra_navegacao {
+      width: 100%;
+      height: 110px;
+      background-color: #111;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    #nav_img {
+      align-items: center;
+      justify-content: center;
+      display: flex;
+      width: 10%;
+      height: 100%;
+    }
+
+    #nav_itens a {
+      text-decoration: none;
+      color: white;
+      margin-right: 15px;
+      font-size: 18px;
+      padding: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    #nav_itens a:hover {
+      background-color: #555;
+    }
+
+    .card {
+      margin: 100px auto;
+      max-width: 1400px;
+      /* AUMENTADO */
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      padding: 40px;
+      display: flex;
+      gap: 60px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .card img {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    .info {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .info h1 {
+      font-size: 2.5em;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .info h2 {
+      font-size: 2em;
+      color: #d10000;
+      margin-bottom: 10px;
+    }
+
+    .info h3 {
+      font-size: 1.3em;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .info p {
+      margin: 6px 0;
+      font-size: 1.1em;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .avaliacao {
+      color: rgb(168, 148, 32);
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    button {
+      background-color: #1c1f1e;
+      color: white;
+      padding: 12px 28px;
+      border: none;
+      font-size: 16px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #353837;
+    }
+
+    #favorite-btn {
+      background-color: #0f0e0e;
+    }
+
+    .pagamento {
+      background-color: #f7f7f7;
+      border-radius: 10px;
+      padding: 12px;
+      margin-top: 10px;
+      font-size: 0.95rem;
+      border-left: 4px solid #000;
+    }
+
+    .escolhasDeTamanhos {
+      margin-top: 20px;
+    }
+
+    .opcoes,
+    .colors {
+      display: flex;
+      gap: 10px;
+      margin: 10px 0 20px;
+      flex-wrap: wrap;
+    }
+
+    .escolha,
+    .color-option {
+      border: 2px solid #ccc;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .escolha:hover,
+    .color-option:hover {
+      border-color: #000;
+    }
+
+    #rodape {
+      width: 100%;
+      background-color: #151616;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 175px;
+    }
+
+    /* A parte do responsivo do css*/
+    @media (max-width: 768px) {
+      .card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .info {
+        text-align: center;
+      }
+
+      .buttons {
+        justify-content: center;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="barra_navegacao">
+    <div id="nav_img">
+      <img src=./imagens/logo.png alt="Logo Adidas" style="width: 69px;
+        height: 56.5px;">
+    </div>
+    <div id="nav_itens">
+      <a href="./index.html">Início</a>
+      <a href="./produtos.html">Produtos</a>
+      <a href="./contato.html">Contato</a>
+      <a href="./sobre.html">Sobre</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src=./imagens/forum200.png alt="Imagem do Produto">
+
+    <div class="info">
+      <h1>Tênis Forum 2000</h1>
+      <div class="avaliacao">⭐⭐⭐⭐☆ (268 avaliações)</div>
+      <h2>R$ 799,99</h2>
+      <h3>Até 8 x R$100,00 sem juros</h3>
+
+      <p><strong>Vendido e entregue por:</strong> Adidas</p>
+      <p><strong>Cores:</strong> Branco e Rosa</p>
+      <p><strong>Marca:</strong> Adidas</p>
+      <p>
+        <strong>Material:</strong> Modelagem padrão, Fecho de cadarço, Cabedal
+        de couro, Forro têxtil
+      </p>
+      <p><strong>Coleção:</strong> Style</p>
+      <p><strong>Gênero:</strong> Feminino</p>
+
+      <div class="escolhasDeTamanhos">
+        <p><strong>Tamanhos disponíveis:</strong></p>
+        <div class="opcoes">
+          <div class="escolha" onclick="tamanhoSelecionado()">38</div>
+          <div class="escolha" onclick="tamanhoSelecionado()">39</div>
+          <div class="escolha" onclick="tamanhoSelecionado()">40</div>
+          <div class="escolha" onclick="tamanhoSelecionado()">42</div>
+          <div class="escolha" onclick="tamanhoSelecionado()">43</div>
+        </div>
+
+        <div class="pagamento">
+          💳 <strong>Pagamento:</strong> Cartão, Pix ou Boleto
+        </div>
+
+        <div class="buttons">
+          <button type="submit">🛒 Comprar</button>
+          <button id="favorite-btn" onclick="favoritado()">
+            ♡ Adicionar aos Favoritos
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="rodape">
+    <p>
+      &copy; 2025 Adidas. Todos os direitos reservados.<br />
+      Feito com ♡ para conectar pessoas e roupas.<br />
+      Siga-nos nas redes sociais (@adidasoficial) e acompanhe as novidades!
+    </p>
+  </div>
+
+  <script>
+    //Escolher tamanho do tênis
+    function tamanhoSelecionado() {
+      const itens = document.getElementsByClassName("escolha");
+
+      for (let i = 0; i < itens.length; i++) {
+        itens[i].addEventListener("click", function () {
+          for (let j = 0; j < itens.length; j++) {
+            itens[j].style.backgroundColor = "";
+          }
+          this.style.backgroundColor = "#c4c4c4";
+        });
+      }
+    }
+    //Botão de adicionar ao favorito
+    function favoritado() {
+      const btnFavoritado = document.getElementById("favorite-btn");
+      const corAtual = btnFavoritado.style.backgroundColor;
+
+      if (corAtual === "rgb(218, 80, 80)" || corAtual === "#da5050") {
+        btnFavoritado.style.backgroundColor = ""; // volta à cor original
+      } else {
+        btnFavoritado.style.backgroundColor = "#da5050"; // fica vermelho
+      }
+    }
+  </script>
+</body>
+
+</html>

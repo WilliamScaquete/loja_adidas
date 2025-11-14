@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | Adidas Oficial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    #barra_navegacao {
+      width: 100%;
+      height: 110px;
+      background-color: #111;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    #nav_img {
+      align-items: center;
+      justify-content: center;
+      display: flex;
+      width: 10%;
+      height: 100%;
+    }
+
+    #nav_itens a {
+      text-decoration: none;
+      color: white;
+      margin-right: 15px;
+      font-size: 18px;
+      padding: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    #nav_itens a:hover {
+      background-color: #555;
+    }
+
+    .card {
+      margin: 50px auto;
+      max-width: 900px;
+      width: 90%;
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      padding: 40px;
+      text-align: center;
+    }
+
+    .card h1 {
+      font-size: 24px;
+      margin-bottom: 30px;
+      color: #111;
+    }
+
+    form div {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    label {
+      font-size: 16px;
+      font-weight: 600;
+      color: #333;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+    }
+
+    input:focus {
+      /*focus = foco*/
+      border-color: #111;
+      outline: none;
+    }
+
+    button {
+      background-color: #111;
+      color: #fff;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #444;
+    }
+
+    #rodape {
+      width: 100%;
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 146.4px;
+    }
+
+    #rodape p {
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        padding: 20px;
+        margin: 30px 10px;
+      }
+
+      #barra_navegacao {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 20px;
+      }
+
+      #nav_itens a {
+        margin-right: 10px;
+        margin-left: 10px;
+      }
+    }
+
+    #aviso {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #111;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      font-size: 14px;
+      display: none;
+      z-index: 1000;
+    }
+
+    #aviso button {
+      background: #fff;
+      color: #111;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      margin-left: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    #aviso button:hover {
+      background: #ddd;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="barra_navegacao">
+    <div id="nav_img">
+      <img src=./imagens/logo.png alt="Logo Adidas" style="width: 69px;
+        height: 56.5px;">
+    </div>
+    <div id="nav_itens">
+      <a href="./index.html">Início</a>
+      <a href="./produtos.html">Produtos</a>
+      <a href="./contato.html">Contato</a>
+      <a href="./sobre.html">Sobre</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h1>QUER FALAR CONOSCO? PREENCHA OS CAMPOS ABAIXO</h1>
+    <form>
+      <div>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required />
+      </div>
+      <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div>
+        <label for="telefone">Número de Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required />
+      </div>
+      <div>
+        <button type="submit">Enviar</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="rodape">
+    <p>
+      &copy; 2025 Adidas. Todos os direitos reservados.<br />
+      Feito com ♡ para conectar pessoas e roupas.<br />
+      Siga-nos nas redes sociais (@adidasoficial) e acompanhe as novidades!
+    </p>
+  </div>
+
+  <!-- Aviso sobre os dados/lgpd -->
+  <div id="aviso">
+    Este site utiliza cookies e coleta dados.
+    <button id="aceitar-lgpd">Aceitar</button>
+  </div>
+
+  <script>
+    const form = document.querySelector("form"); // ele cria uma variavel form e guarda dentro dela o formulário da página
+
+    form.addEventListener("submit", function (e) {
+      // ele vai ser executado toda vez que o usuário clicar no botão enviar.
+      e.preventDefault(); // ele impede o envio automático
+
+      // ele analisa o consentimento LGPD
+      const consentimento = localStorage.getItem("lgpd");
+
+      if (consentimento) {
+        // agora verifica se há qualquer dado LGPD armazenado
+        // o usuário aceitou a coleta dos dados
+        const dados = {
+          nome: document.getElementById("nome").value,
+          email: document.getElementById("email").value,
+          telefone: document.getElementById("telefone").value,
+          consentimento: "aceito",
+          data: new Date().toLocaleString(), //ele grava a data e a hora do evento
+        };
+
+        // guarda todos os dados dentro da chave lgpd do localStorage
+        localStorage.setItem("lgpd", JSON.stringify(dados));
+
+        console.log("Dados armazenados no LGPD:", dados); // o aviso
+
+        alert(
+          " Sua mensagem foi enviada com sucesso!\n Os dados foram armazenados"
+        );
+        form.reset();
+      } else {
+        // o usuário NÃO aceitou a coleta os dados
+        alert(
+          " Você precisa aceitar o uso de cookies (LGPD) antes de enviar suas informações."
+        );
+      }
+    });
+
+    const banner = document.getElementById("aviso");
+    const botaoAceitar = document.getElementById("aceitar-lgpd");
+
+    // mostra se o usuário ainda não aceitou
+    if (!localStorage.getItem("lgpd")) {
+      banner.style.display = "block";
+    }
+
+    // clicar em "Aceitar", ele leva para a tela de contatos em si
+    botaoAceitar.addEventListener("click", () => {
+      // ele cria uma estrutura inicial no localStorage
+      localStorage.setItem("lgpd", JSON.stringify({ consentimento: "sim" }));
+      banner.style.display = "none";
+      alert("Você aceitou o uso de cookies!");
+    });
+  </script>
+</body>
+
+</html>

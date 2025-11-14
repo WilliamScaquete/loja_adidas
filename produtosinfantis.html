@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Produtos | Adidas Oficial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style type="text/css">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-image: url(imagens/logo1.png);
+      background-repeat: no-repeat;
+      background-position: center top;
+      background-color: #f5f5f5;
+    }
+
+    #barra_navegacao {
+      width: 100%;
+      height: 110px;
+      background-color: #111;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      /* Fixa no topo ao rolar */
+      top: 0;
+      z-index: 100;
+    }
+
+    #nav_img {
+      align-items: center;
+      justify-content: center;
+      display: flex;
+      width: 10%;
+      height: 100%;
+    }
+
+    #nav_itens a {
+      text-decoration: none;
+      color: white;
+      margin-right: 15px;
+      font-size: 18px;
+      padding: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    #nav_itens a:hover {
+      background-color: #555;
+    }
+
+    #conteudo {
+      padding: 20px 10%;
+      width: 100%;
+    }
+
+    #conteudo h1 {
+      text-align: center;
+      color: rgb(0, 0, 0);
+      margin-bottom: 40px;
+    }
+
+    #categorias {
+      padding: 10px 0;
+      margin-top: 30px;
+      margin-left: 10%;
+    }
+
+    #categorias ul {
+      margin-bottom: 30px;
+    }
+
+    #categorias li {
+      padding-bottom: 12px;
+    }
+
+    #categorias a {
+      text-decoration: none;
+      color: #44403b;
+    }
+
+    #categorias a:hover {
+      color: rgb(0, 0, 0);
+    }
+
+    .secao {
+      margin-bottom: 60px;
+    }
+
+    .secao h4 {
+      margin-bottom: 20px;
+      color: #333;
+      border-left: 4px solid rgb(0, 0, 0);
+      /* Destaque lateral */
+      padding-left: 10px;
+    }
+
+    .produtos {
+      display: grid;
+      /*define como os elementos do site serão exibidos. */
+      grid-template-columns: repeat(auto-fit,
+          minmax(250px, 1fr));
+      /* responsivo */
+      gap: 40px;
+      /*define os espaços entre as linhas e colunas. */
+      padding: 20px 0;
+    }
+
+    .produto {
+      background-color: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .produto:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .produto img {
+      padding: 25px;
+      height: 220px;
+      object-fit: contain;
+      /* Evita distorção da imagem */
+      transition: transform 0.3s;
+    }
+
+    .produto img:hover {
+      transform: scale(1.05);
+      /*efeito de zoom */
+    }
+
+    .produto h3 {
+      margin: 10px 0;
+      color: #111;
+    }
+
+    .produto p {
+      margin: 5px 0;
+    }
+
+    .produto strong {
+      color: rgb(0, 0, 0);
+    }
+
+    #rodape {
+      width: 100%;
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      position: absolute;
+      bottom: 20;
+      left: 0;
+    }
+
+    #rodape p {
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      #barra_navegacao {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+      }
+
+      #nav_itens {
+        margin-top: 10px;
+      }
+
+      #nav_itens a {
+        display: inline-block;
+        margin: 5px;
+      }
+
+      #conteudo {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="barra_navegacao">
+    <div id="nav_img">
+      <img src=./imagens/logo.png alt="Logo Adidas" style="width: 69px;
+        height: 56.5px;">
+    </div>
+    <div id="nav_itens">
+      <a href="./index.html">Início</a>
+      <a href="./produtos.html">Produtos</a>
+      <a href="./contato.html">Contato</a>
+      <a href="./sobre.html">Sobre</a>
+    </div>
+  </div>
+
+  <div id="categorias">
+    <ul>
+      <li><a href="./produtosmasculinos.html"> Produtos Masculinos</a></li>
+      <li><a href="./produtosfemininos.html"> Produtos Femininos</a></li>
+      <li><a href="./produtos.html"> Todos os Produtos</a></li>
+    </ul>
+  </div>
+
+  <div id="conteudo">
+    <h1>Destaques Infantis</h1>
+
+    <div class="secao">
+      <div class="produtos">
+        <div class="produto">
+          <a href="./produto7.html"><img src=./imagens/TCars.png alt="Saia Longa Básica Marrom"></a>
+          <h3>Tênis infantil Adidas Pixar Cars</h3>
+          <p>Confortável e estilosa</p>
+          <p><strong>R$ 449,99</strong></p>
+        </div>
+
+        <div class="produto">
+          <a href="./produto8.html"><img src=./imagens/Start_Laranja.png alt="Saia Midi Jeans
+              Azul"></a>
+          <h3>Tênis Infantil Break Start</h3>
+          <p>Alta durabilidade</p>
+          <p><strong>R$299,99</strong></p>
+        </div>
+
+        <div class="produto">
+          <a href="./produto9.html"><img src=./imagens/Comfort_Branco.png alt="Saia Longa de Sarja
+              Marrom"></a>
+          <h3>Tênis infantis Tensaur Comfort</h3>
+          <p>Leve e moderno</p>
+          <p><strong>R$349,99</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="rodape">
+    <p>
+      &copy; 2025 Adidas. Todos os direitos reservados.<br />
+      Feito com ♡ para conectar pessoas e roupas.<br />
+      Siga-nos nas redes sociais (@adidasoficial) e acompanhe as novidades!
+    </p>
+  </div>
+</body>
+
+</html>
